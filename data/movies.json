@@ -1,0 +1,137 @@
+[
+  {
+    "id": "1",
+    "titulo": "Inception",
+    "sinopse": "Um ladrão que rouba segredos corporativos através do uso da tecnologia de compartilhamento de sonhos, recebe a tarefa inversa de plantar uma ideia na mente de um CEO.",
+    "genero": "Ficção Científica",
+    "ano_lancamento": "2010",
+    "popularidade": 9.8,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fflxt.tmsimg.com%2Fassets%2Fp7825626_p_v8_af.jpg&f=1&nofb=1&ipt=a4949bc467d304e9be24e1b814aedb0c592d38bc6de4b7c68cbdf66c6c455940"
+  },
+  {
+    "id": "2",
+    "titulo": "O Poderoso Chefão",
+    "sinopse": "A história da família Corleone, uma das mais importantes famílias da máfia italiana em Nova York.",
+    "genero": "Drama",
+    "ano_lancamento": "1972",
+    "popularidade": 9.9,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FoJagOzBu9Rdd9BrciseCm3U3MCU.jpg&f=1&nofb=1&ipt=b2d69c20445a56649b1c75e97b0db5ff4cb5877acd452d87ff475f9d2fdc7be3"
+  },
+  {
+    "id": "3",
+    "titulo": "Interestelar",
+    "sinopse": "Uma equipe de exploradores viaja através de um buraco de minhoca no espaço em uma tentativa de garantir a sobrevivência da humanidade.",
+    "genero": "Ficção Científica",
+    "ano_lancamento": "2014",
+    "popularidade": 9.6,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91vmAIK3d5L._AC_SL1500_.jpg&f=1&nofb=1&ipt=3ac26e0b1b4372183c1a33b2e03119098fb27df02fcac4bfa95c8d396a39a590"
+  },
+  {
+    "id": "4",
+    "titulo": "Pulp Fiction",
+    "sinopse": "As vidas de dois assassinos da máfia, um boxeador, um gângster e sua esposa, e um par de assaltantes de restaurante se entrelaçam em quatro histórias de violência e redenção.",
+    "genero": "Crime",
+    "ano_lancamento": "1994",
+    "popularidade": 9.7,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fposterspy.com%2Fwp-content%2Fuploads%2F2023%2F06%2Fimage00005-copie-3.jpg&f=1&nofb=1&ipt=701e961b2646a0f8114a8de0175963779f9c9efebf0b8c5ce7e88c81fcb074d3"
+  },
+  {
+    "id": "5",
+    "titulo": "A Origem dos Guardiões",
+    "sinopse": "Quando um espírito maligno chamado Pitch desafia os Guardiões, eles devem se unir para proteger as esperanças, crenças e imaginação das crianças.",
+    "genero": "Animação",
+    "ano_lancamento": "2012",
+    "popularidade": 8.5,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcinemacomrapadura.com.br%2Fimagens%2F2012%2F11%2FOrigem-dos-Guardioes-Poster-01-615x867.jpg&f=1&nofb=1&ipt=fee343db6d0e25eb769677f3214ee0c07d605bcd6c4bf597f19bca57e876297c"
+  },
+  {
+    "id": "6",
+    "titulo": "Duna",
+    "sinopse": "Uma aventura mítica e carregada de emoção, Duna conta a história de Paul Atreides, um jovem brilhante e talentoso que deve viajar para o planeta mais perigoso do universo para garantir o futuro de sua família e seu povo.",
+    "genero": "Ficção Científica",
+    "ano_lancamento": "2021",
+    "popularidade": 9.1,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpipocanamadrugada.com.br%2Fsite%2Fwp-content%2Fuploads%2F2023%2F05%2FDuna-Parte-2.jpg&f=1&nofb=1&ipt=ff6142dd7735b33286fdc702986bc73ef9236814279fb3a42082a1a6a2f06ac8"
+  },
+  {
+    "id": "7",
+    "titulo": "Oppenheimer",
+    "sinopse": "A história do físico J. Robert Oppenheimer e o seu papel no desenvolvimento da primeira bomba atômica durante a Segunda Guerra Mundial.",
+    "genero": "Biografia",
+    "ano_lancamento": "2023",
+    "popularidade": 9.4,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fbr.web.img2.acsta.net%2Fpictures%2F23%2F05%2F08%2F10%2F29%2F0695770.jpg&f=1&nofb=1&ipt=9a0bc4d9d09e3405b9a445527ad1e678d4085bf1929e97a6bc1071dafddc922f"
+  },
+  {
+    "id": "8",
+    "titulo": "Barbie",
+    "sinopse": "Depois de ser expulsa da Barbielândia por ser uma boneca menos que perfeita, Barbie parte para o mundo humano para encontrar a verdadeira felicidade.",
+    "genero": "Comédia",
+    "ano_lancamento": "2023",
+    "popularidade": 8.9,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmir-s3-cdn-cf.behance.net%2Fproject_modules%2Fhd%2Fce578c174088799.649bb208e091f.png&f=1&nofb=1&ipt=1e84dede0cbd63e4328b7675c83b7083a8c526adf0c99b88d3843cb9f0c50b97"
+  },
+  {
+    "id": "9",
+    "titulo": "Homem-Aranha: Através do Aranhaverso",
+    "sinopse": "Miles Morales se une a Gwen Stacy para uma aventura através do multiverso, onde encontram uma equipe de Aranhas, encarregada de proteger a existência do multiverso.",
+    "genero": "Animação",
+    "ano_lancamento": "2023",
+    "popularidade": 9.3,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.themoviedb.org%2Ft%2Fp%2Foriginal%2FxxPXsL8V95dTwL5vHWIIQALkJQS.jpg&f=1&nofb=1&ipt=0df08d991468fb994c9dc8fbc6d6dad06e873406aedee0df1893e9b56da7ca35"
+  },
+  {
+    "id": "10",
+    "titulo": "Assassinos da Lua das Flores",
+    "sinopse": "A saga de mistério e romance de uma família indígena Osage que é perseguida por um esquema de assassinatos cruéis nos anos 1920.",
+    "genero": "Crime",
+    "ano_lancamento": "2023",
+    "popularidade": 9.0,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcinemaeafins.com.br%2Fwp-content%2Fuploads%2F2023%2F09%2Fassassinos-da-lua-das-flores-poster-nacional.jpg&f=1&nofb=1&ipt=0e0b36e8658d84c62ed80904794568052adf8a62f2f1ad13358133491e6fe8ed"
+  },
+  {
+    "id": "11",
+    "titulo": "Guardiões da Galáxia Vol. 3",
+    "sinopse": "O grupo de desajustados Guardiões da Galáxia está se adaptando à vida em Luganenhum. Mas não demora muito para que suas vidas sejam viradas de cabeça para baixo por ecoando ecos do passado de Rocket. Peter Quill, ainda se recuperando da perda de Gamora, deve reunir sua equipe em uma perigosa missão para salvar a vida de Rocket.",
+    "genero": "Ficção Científica",
+    "ano_lancamento": "2023",
+    "popularidade": 8.7,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.awsli.com.br%2F800x800%2F1610%2F1610163%2Fproduto%2F208108598%2Fposter-guardioes-da-galaxia-vol-3-a-6ec474ef.jpg&f=1&nofb=1&ipt=7ea3e10b1b960718a7f772baeac67085fcbd47b6b5165a280a4d9ecdd5eaf4c9"
+  },
+  {
+    "id": "12",
+    "titulo": "The Flash",
+    "sinopse": "Barry Allen viaja no tempo para evitar o assassinato de sua mãe, o que traz consequências não intencionais para sua linha do tempo, criando uma realidade alternativa onde ele é o único super-herói.",
+    "genero": "Ação",
+    "ano_lancamento": "2023",
+    "popularidade": 7.1,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdna.artstation.com%2Fp%2Fassets%2Fcovers%2Fimages%2F063%2F097%2F332%2Flarge%2Fwilliam-j-harris-william-j-harris-the-flash-movie-2023-official-poster.jpg%3F1684723245&f=1&nofb=1&ipt=f78d6cb4121eabecb48d2c80c3df35d1b909b161b8936539463207d842072553"
+  },
+  {
+    "id": "13",
+    "titulo": "John Wick 4",
+    "sinopse": "John Wick descobre um caminho para derrotar a High Table. Mas antes que ele possa ganhar sua liberdade, Wick deve enfrentar um novo inimigo com alianças poderosas em todo o mundo.",
+    "genero": "Ação",
+    "ano_lancamento": "2023",
+    "popularidade": 8.8,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdna.artstation.com%2Fp%2Fassets%2Fimages%2Fimages%2F059%2F529%2F862%2Flarge%2Frahal-nejraoui-john-wick-by-rahalarts.jpg%3F1676574097&f=1&nofb=1&ipt=22a69c6ca8b91d474483af56b83e75835b340bdf6883213c0dd483370ca63a79"
+  },
+  {
+    "id": "14",
+    "titulo": "The Lord of the Rings: The Fellowship of the Ring",
+    "sinopse": "O jovem hobbit Frodo Bolseiro herda um anel e precisa embarcar em uma jornada para destruí-lo e salvar a Terra Média do Senhor das Trevas Sauron.",
+    "genero": "Fantasia",
+    "ano_lancamento": "2001",
+    "popularidade": 9.5,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages-na.ssl-images-amazon.com%2Fimages%2FS%2Fpv-target-images%2F63006f8c3192e6f732b9f699f5ed368fb557e6742ca8c01209fef0c046d91113._RI_V_TTW_.jpg&f=1&nofb=1&ipt=4315cafc64c65e695b079ced83e959c4bf761bc76f67639437eabdadbd7ae290"
+  },
+  {
+    "id": "15",
+    "titulo": "Forrest Gump",
+    "sinopse": "A vida de um homem com baixo QI, mas com um bom coração, que participa de vários eventos históricos importantes nos Estados Unidos.",
+    "genero": "Drama",
+    "ano_lancamento": "1994",
+    "popularidade": 9.4,
+    "url_capa": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FsaHP97rTPS5eLmrLQEcANmKrsFl.jpg&f=1&nofb=1&ipt=6c4353a3d7ba2a2c6d382fa8577da626b05d284358d96f2ac66c24cdae513c9b"
+  }
+]
